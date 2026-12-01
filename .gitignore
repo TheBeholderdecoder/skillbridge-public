@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.data/
+.wrangler/
+.tsupgrader/
+*.tsbuildinfo
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+*.pem
+*.key

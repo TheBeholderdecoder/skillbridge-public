@@ -1,0 +1,8 @@
+/service-worker.js
+  Cache-Control: no-cache
+
+/manifest.webmanifest
+  Cache-Control: no-cache
+
+/skillbridge-offline-v1
+  Cache-Control: no-cache
